@@ -1,0 +1,16 @@
+{
+  "name": "playwright-e2e-demo",
+  "version": "1.0.0",
+  "description": "E2E automation tests for SauceDemo using Playwright + TypeScript (Page Object Model)",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:report": "playwright show-report",
+    "test:ui": "playwright test --ui"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0"
+  }
+}
