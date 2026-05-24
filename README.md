@@ -1,6 +1,6 @@
 # Playwright E2E Demo
 
-![Playwright Tests](https://github.com/YOUR_GITHUB_USERNAME/playwright-e2e-demo/actions/workflows/playwright.yml/badge.svg)
+![Playwright Tests](https://github.com/Rudyasha/playwright-e2e-demo/actions/workflows/playwright.yml/badge.svg)
 
 End-to-end test suite for [SauceDemo](https://www.saucedemo.com) — a publicly available demo e-commerce application. Built with **Playwright** and **TypeScript** using the **Page Object Model** pattern.
 
